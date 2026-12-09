@@ -274,7 +274,7 @@ export func list_items(req) {
 }
 
 export func list_projects(req) {
-	project_rows_result := db_query_safe("SELECT p.id, p.name, p.description, p.created_at, p.updated_at, COUNT(i.id) AS items_count FROM projects p LEFT JOIN items i ON i.project_id = p.id GROUP BY p.id ORDER BY p.id ASC", [])
+	project_rows_result := db_query_safe("SELECT p.id, p.name, p.description, p.created_at, p.updated_at, (SELECT COUNT(*) FROM items i WHERE i.project_id = p.id) AS items_count FROM projects p ORDER BY p.id ASC", [])
 	if !project_rows_result["ok"] {
 		return api_json(req, 500, {"error": "Database query failed"})
 	}
