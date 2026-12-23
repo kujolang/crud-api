@@ -3,6 +3,7 @@
 ## 1.0.3 - 2026-12-23
 
 - Verify compatibility with the official Kujo 1.11.0 release.
+- Bundle Manrope locally so dashboard builds no longer depend on Google Fonts.
 - Make SQLite writes atomic, isolate request state and use indexed counts. Refresh dashboard dependencies with npm ci from the frontend directory.
 
 ## [1.0.2] - 2026-10-22

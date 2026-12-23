@@ -1,4 +1,6 @@
 :root {
+	--font-body: "Manrope Variable", system-ui, sans-serif;
+	--font-heading: var(--font-body);
 	--bg: #f4efe7;
 	--surface: #fffdf9;
 	--surface-strong: #fff;
