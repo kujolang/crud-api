@@ -1,6 +1,6 @@
 # CRUD API
 
-[![Version](https://img.shields.io/badge/version-1.0.2-black)](https://github.com/kujolang/crud-api)
+[![Version](https://img.shields.io/badge/version-1.0.3-black)](https://github.com/kujolang/crud-api)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 [![built with Kujo](https://img.shields.io/badge/built%20with-Kujo-white.svg)](https://github.com/kujolang/kujo)
 [![SQLite](https://img.shields.io/badge/database-SQLite-black)](https://www.sqlite.org/)
