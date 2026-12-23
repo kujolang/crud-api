@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import "@fontsource-variable/manrope/latin.css";
+import "@fontsource-variable/manrope/index.css";
 import { api_base_url } from "@/lib/runtime-config";
 import "./globals.css";
 
